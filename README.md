@@ -55,6 +55,20 @@ The predictors included room price, cleanliness, service quality, distance from 
 * Cleanliness and loyalty program membership were positively associated with satisfaction.
 * Higher room prices and greater distance from the city center were associated with lower guest satisfaction.
 
+## Visualizations
+
+### Guest Satisfaction vs Key Predictors
+
+The plots below show the relationships between guest satisfaction and four continuous predictors: room price, cleanliness, service quality, and distance from the city center.
+
+![Guest Satisfaction vs Key Predictors](satisfaction_predictors.png)
+
+### Regression Diagnostics
+
+Regression diagnostic plots were used to assess the assumptions and overall suitability of the multiple linear regression model.
+
+![Regression Diagnostics](regression_diagnostics.png)
+
 ## Model Evaluation
 
 Predictive performance was evaluated using three train-test configurations:
